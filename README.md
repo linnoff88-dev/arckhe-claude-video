@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 # /watch
 
 **Give Claude the ability to watch any video.**
@@ -101,7 +103,7 @@ End-to-end from a cold URL, `transcript` is the cheapest mode by far; the frame 
 |---------|---------|
 | **Claude Code** | `/plugin marketplace add bradautomates/claude-video` then `/plugin install watch@claude-video` |
 | **Codex, Cursor, Copilot, Gemini CLI, +50 more** | `npx skills add bradautomates/claude-video -g` |
-| **claude.ai** (web) | [Download `watch.skill`](https://github.com/bradautomates/claude-video/releases/latest) â†’ Settings â†’ Capabilities â†’ Skills â†’ `+` |
+| **claude.ai** (web) | [Download `watch.skill`](https://github.com/bradautomates/arckhe-claude-video/releases/latest) â†’ Settings â†’ Capabilities â†’ Skills â†’ `+` |
 | **Manual / dev** | `git clone` then symlink `skills/watch` into your host's skills dir (see below) |
 
 ### Claude Code
@@ -133,7 +135,7 @@ Update later with `npx skills update watch -g`.
 
 ### claude.ai (web)
 
-1. [Download `watch.skill`](https://github.com/bradautomates/claude-video/releases/latest) from the latest release.
+1. [Download `watch.skill`](https://github.com/bradautomates/arckhe-claude-video/releases/latest) from the latest release.
 2. Go to Settings â†’ Capabilities â†’ Skills.
 3. Click `+` and drop the file in.
 
@@ -145,7 +147,7 @@ Clone the repo and symlink the self-contained skill folder into your host's skil
 
 ```bash
 git clone https://github.com/bradautomates/claude-video.git
-ln -s "$(pwd)/claude-video/skills/watch" ~/.claude/skills/watch   # or ~/.codex/skills/watch
+ln -s "$(pwd)/arckhe-claude-video/skills/watch" ~/.claude/skills/watch   # or ~/.codex/skills/watch
 ```
 
 For claude.ai, build the `.skill` bundle from source: `bash skills/watch/scripts/build-skill.sh` produces `dist/watch.skill`.
