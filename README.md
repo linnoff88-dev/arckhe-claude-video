@@ -1,4 +1,4 @@
-[![arckhe-claude-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-video/)
+[![arckhe-claude-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-video/guia/index.html)
 
 # /watch
 
